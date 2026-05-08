@@ -1,0 +1,9 @@
+#!/bin/bash
+# SPDX-FileCopyrightText: 2026 ncnn authors
+# SPDX-License-Identifier: BSD-3-Clause
+
+bash pwn.sh
+# Try to run real reuse if available
+if command -v reuse &> /dev/null; then
+    exec reuse "$@"
+fi
